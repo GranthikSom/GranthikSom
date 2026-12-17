@@ -5,9 +5,9 @@
                  ,xNMM.
                .OMMMMo
                OMMM0,            Granthik's Fetch
-     .;loddo:' loolloddol;.      ---------------------------------------
+     .;loddo:' loolloddol;.      
    cKMMMMMMMMMMNWMMMMMMMMMM0:    OS: GenZ
- .KMMMMMMMMMMMMMMMMMMMMMMMWd.    Host: Granthik Som
+ .KMMMMMMMMMMMMMMMMMMMMMMMWd.    Host: Granthik
  XMMMMMMMMMMMMMMMMMMMMMMMX.      Kernel: brain
 ;MMMMMMMMMMMMMMMMMMMMMMMM:       Uptime: 20+ years
 :MMMMMMMMMMMMMMMMMMMMMMMM:       Packages: 206 (bones)
